@@ -1,10 +1,10 @@
-# Kitchen Compass (Recipe Explorer)
+#  HOLLY MOLLYU (Recipe Explorer)
 
 Mobile App Design (Flutter), Semester 2026-2 — Final Project
 
 - **Name:** Thapa Meenal
 - **Student ID:** 2024791280
-- **App name:** Kitchen Compass
+- **App name:** HOLLY MOLLY
 - **Flutter version:** Flutter 3.50.1 (stable channel, Dart 3.14.0)
 
 A Flutter app that lets you browse recipes by category, search for meals, read the
