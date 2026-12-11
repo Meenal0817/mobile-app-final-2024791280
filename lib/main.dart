@@ -24,12 +24,14 @@ class _RecipeExplorerAppState extends State<RecipeExplorerApp> {
   bool _dark = false;
 
   // Personal color theme: change seedColor to make the app yours.
-  static const Color _seed = Color(0xFFE4572E);
+  static const Color _seed = Color(0xFF9572E);
 
   ThemeData _theme(Brightness brightness) => ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: _seed, brightness: brightness),
+        scaffoldBackgroundColor: const Color(0xFFFFC0CB),
       );
+
 
   @override
   Widget build(BuildContext context) {
