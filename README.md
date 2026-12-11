@@ -1,4 +1,4 @@
-#  HOLLY MOLLYU (Recipe Explorer)
+#  HOLLY MOLLY (Recipe Explorer)
 
 Mobile App Design (Flutter), Semester 2026-2 — Final Project
 
