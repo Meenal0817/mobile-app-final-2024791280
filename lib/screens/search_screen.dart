@@ -98,8 +98,20 @@ class _SearchScreenState extends State<SearchScreen> {
       return Center(
         child: Padding(
           padding: const EdgeInsets.all(24),
-          child: Text(
-            'No meals found for "$_lastQuery".\nTry another name.',
+          child: Text.rich(
+            TextSpan(
+              style: DefaultTextStyle.of(context).style,
+              children: [
+                const TextSpan(text: 'no meal match '),
+                TextSpan(
+                  text: _lastQuery,
+                  style: const TextStyle(
+                    color: Colors.red,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ],
+            ),
             textAlign: TextAlign.center,
           ),
         ),
